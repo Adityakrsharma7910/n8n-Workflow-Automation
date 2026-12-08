@@ -10,7 +10,7 @@ This project uses AI and workflow automation to simplify the process by automati
 
 ## ⚙️ Workflow Preview
 
-![Customer Feedback AI Automation Workflow](workflow-preview.png)
+![Customer Feedback AI Automation Workflow](workflow-preview.png.png)
 
 *Complete workflow designed and connected using n8n.*
 
